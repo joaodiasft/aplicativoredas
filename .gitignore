@@ -1,0 +1,10 @@
+# Raiz do monorepo
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.*
+.env
+.env.*
+
+# Ferramentas locais (opcional)
+.cursor/
